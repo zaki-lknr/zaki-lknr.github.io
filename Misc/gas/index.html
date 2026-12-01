@@ -1412,22 +1412,9 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#ui" class="md-nav__link">
-    UI
-  </a>
-  
-    <nav class="md-nav" aria-label="UI">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
-    アラートダイアログ
+  <a href="#post" class="md-nav__link">
+    Post
   </a>
   
 </li>
@@ -1445,7 +1432,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     プロパティ
   </a>
   
@@ -1970,22 +1957,9 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#ui" class="md-nav__link">
-    UI
-  </a>
-  
-    <nav class="md-nav" aria-label="UI">
-      <ul class="md-nav__list">
-        
           <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
-    アラートダイアログ
+  <a href="#post" class="md-nav__link">
+    Post
   </a>
   
 </li>
@@ -2003,7 +1977,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     プロパティ
   </a>
   
@@ -2044,11 +2018,28 @@
 <h3 id="get">Get</h3>
 <div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">resp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">UrlFetchApp</span><span class="p">.</span><span class="nx">fetch</span><span class="p">(</span><span class="nx">url</span><span class="p">);</span>
 </code></pre></div>
-<h2 id="ui">UI</h2>
-<p><a href="https://developers.google.com/apps-script/reference/base/browser?hl=ja">Class Browser、<code>inputBox()</code>、<code>msgBox()</code>はdeprecated</a></p>
-<h3 id="_3">アラートダイアログ</h3>
-<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">ui</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">SpreadsheetApp</span><span class="p">.</span><span class="nx">getUi</span><span class="p">();</span>
-<span class="kd">const</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ui</span><span class="p">.</span><span class="nx">alert</span><span class="p">(</span><span class="nx">message_string</span><span class="p">);</span>
+<h3 id="post">Post</h3>
+<p><code>key1=value1&amp;key2=value2&amp;...</code>形式のpayloadで元が辞書型の変数であれば、文字列を組み立てる必要はなく辞書型をそのまま指定すればよい。</p>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">payload</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">key1</span><span class="o">:</span><span class="w"> </span><span class="s2">"value1"</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">key2</span><span class="o">:</span><span class="w"> </span><span class="s2">"value2"</span>
+<span class="p">}</span>
+
+<span class="kd">const</span><span class="w"> </span><span class="nx">resp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">UrlFetchApp</span><span class="p">.</span><span class="nx">fetch</span><span class="p">(</span><span class="nx">url</span><span class="p">,</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="nx">method</span><span class="o">:</span><span class="w"> </span><span class="s1">'post'</span><span class="p">,</span>
+<span class="w">  </span><span class="nx">payload</span><span class="o">:</span><span class="w"> </span><span class="nx">payload</span>
+<span class="p">})</span>
+<span class="sb">````</span>
+
+<span class="err">##</span><span class="w"> </span><span class="nx">UI</span>
+
+<span class="p">[</span><span class="nx">Class</span><span class="w"> </span><span class="nx">Browser</span><span class="err">、</span><span class="sb">`inputBox()`</span><span class="err">、</span><span class="sb">`msgBox()`</span><span class="nx">はdeprecated</span><span class="p">](</span><span class="nx">https</span><span class="o">:</span><span class="c1">//developers.google.com/apps-script/reference/base/browser?hl=ja)</span>
+
+<span class="err">###</span><span class="w"> </span><span class="nx">アラートダイアログ</span>
+
+<span class="sb">```javascript</span>
+<span class="sb">const ui = SpreadsheetApp.getUi();</span>
+<span class="sb">const result = ui.alert(message_string);</span>
 </code></pre></div>
 <p><a href="https://developers.google.com/apps-script/guides/dialogs?hl=ja#alert_dialogs">Google Workspace ドキュメントのダイアログとサイドバー  |  Apps Script  |  Google for Developers</a></p>
 <h3 id="prompt">テキスト入力 (prompt)</h3>
@@ -2063,7 +2054,7 @@
 <span class="p">}</span>
 </code></pre></div>
 <p><a href="https://developers.google.com/apps-script/guides/dialogs?hl=ja#prompt_dialogs">Google Workspace ドキュメントのダイアログとサイドバー  |  Apps Script  |  Google for Developers</a></p>
-<h2 id="_4">プロパティ</h2>
+<h2 id="_3">プロパティ</h2>
 <p><a href="https://developers.google.com/apps-script/guides/properties?hl=ja">プロパティ サービス  |  Apps Script  |  Google for Developers</a></p>
 <p>ハードコードしたくないパラメタ類はプロパティを使って外部入力可能。いくつか種類がある。</p>
 <ul>
