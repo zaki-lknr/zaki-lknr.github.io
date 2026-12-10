@@ -1472,13 +1472,20 @@
       
         <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
-    配列要素を全て出力
+    複数の値を取得
   </a>
   
 </li>
       
         <li class="md-nav__item">
   <a href="#_6" class="md-nav__link">
+    配列要素を全て出力
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
     出力からクォーテーションを削除
   </a>
   
@@ -1919,13 +1926,20 @@
       
         <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
-    配列要素を全て出力
+    複数の値を取得
   </a>
   
 </li>
       
         <li class="md-nav__item">
   <a href="#_6" class="md-nav__link">
+    配列要素を全て出力
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
     出力からクォーテーションを削除
   </a>
   
@@ -1965,10 +1979,13 @@
 <h2 id="_4">特定の値を取得</h2>
 <div class="highlight"><pre><span></span><code><span class="go">command | jq '.list[0].key'</span>
 </code></pre></div>
-<h2 id="_5">配列要素を全て出力</h2>
+<h2 id="_5">複数の値を取得</h2>
+<div class="highlight"><pre><span></span><code><span class="go">command | jq '.path.key1','.path.key2'</span>
+</code></pre></div>
+<h2 id="_6">配列要素を全て出力</h2>
 <div class="highlight"><pre><span></span><code><span class="go">command | jq '.list[].key'</span>
 </code></pre></div>
-<h2 id="_6">出力からクォーテーションを削除</h2>
+<h2 id="_7">出力からクォーテーションを削除</h2>
 <p><code>-r</code>を付与</p>
 <div class="highlight"><pre><span></span><code><span class="go">command | jq -r '.list[0].key'</span>
 </code></pre></div>
