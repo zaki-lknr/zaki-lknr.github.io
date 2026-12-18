@@ -912,6 +912,13 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#clone" class="md-nav__link">
+    サブモジュール含めてclone
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2622,6 +2629,13 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#clone" class="md-nav__link">
+    サブモジュール含めてclone
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -3385,6 +3399,9 @@
 </code></pre></div>
 <p>実は<code>-l</code>は無くてもよい。</p>
 <div class="highlight"><pre><span></span><code><span class="gp">$ </span>git<span class="w"> </span>clone<span class="w"> </span>&lt;repository-url&gt;<span class="w"> </span>&lt;local-path&gt;
+</code></pre></div>
+<h3 id="clone">サブモジュール含めてclone</h3>
+<div class="highlight"><pre><span></span><code><span class="go">git clone --recurse-submodules &lt;repository-url&gt;</span>
 </code></pre></div>
 <h2 id="_2">ローカルリポジトリ作成</h2>
 <p>リポジトリ用ディレクトリを作ってそのディレクトリ上で<code>git init</code>して<code>README.md</code>をinitial commitする。</p>
