@@ -3472,7 +3472,7 @@ $ git commit -m "first commit"
 <span class="go">error: Please commit or stash them.</span>
 </code></pre></div>
 <p>エラーになるので、退避してrebaseする</p>
-<div class="highlight"><pre><span></span><code><span class="gp">$ </span>git<span class="w"> </span>stash<span class="w"> </span>save
+<div class="highlight"><pre><span></span><code><span class="gp">$ </span>git<span class="w"> </span>stash<span class="w"> </span>push
 <span class="gp">$ </span>git<span class="w"> </span>rebase<span class="w"> </span>origin/hogehoge
 <span class="gp">$ </span>git<span class="w"> </span>stash<span class="w"> </span>pop
 </code></pre></div>
@@ -3669,11 +3669,12 @@ If it does not apply cleanly, you will be given an opportunity to</p>
 <div class="highlight"><pre><span></span><code><span class="go">git stash list</span>
 </code></pre></div>
 <h3 id="_24">退避</h3>
-<p>現在の未コミットの変更をstashへ退避</p>
-<div class="highlight"><pre><span></span><code><span class="go">git stash save</span>
+<p>現在の未コミットの変更をstashへ退避<br />
+昔は<code>git stash save</code>だったがdeprecatedであり現在は<code>push</code>を使う。</p>
+<div class="highlight"><pre><span></span><code><span class="go">git stash push</span>
 </code></pre></div>
 <h3 id="_25">名前付きの退避</h3>
-<div class="highlight"><pre><span></span><code><span class="go">git stash save comment</span>
+<div class="highlight"><pre><span></span><code><span class="go">git stash push comment</span>
 </code></pre></div>
 <p><code>list</code>実行時にコメントが表示される。</p>
 <h3 id="_26">退避データをもとに戻す</h3>
