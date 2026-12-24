@@ -1589,6 +1589,26 @@
       
         <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
+    リモートの証明書確認
+  </a>
+  
+    <nav class="md-nav" aria-label="リモートの証明書確認">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    証明書のファイル化
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
     ファイル内容確認
   </a>
   
@@ -1610,7 +1630,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
     証明書ファイルの確認
   </a>
   
@@ -2005,6 +2025,26 @@
       
         <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
+    リモートの証明書確認
+  </a>
+  
+    <nav class="md-nav" aria-label="リモートの証明書確認">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    証明書のファイル化
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
     ファイル内容確認
   </a>
   
@@ -2026,7 +2066,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
     証明書ファイルの確認
   </a>
   
@@ -2105,7 +2145,13 @@
 <li>OU(Organization Unit Name): 部門名</li>
 <li>CN(Common Name): FQDN</li>
 </ul>
-<h2 id="_4">ファイル内容確認</h2>
+<h2 id="_4">リモートの証明書確認</h2>
+<div class="highlight"><pre><span></span><code><span class="go">openssl s_client -connect &lt;addr&gt;:&lt;port&gt; -showcerts &lt; /dev/null</span>
+</code></pre></div>
+<h3 id="_5">証明書のファイル化</h3>
+<div class="highlight"><pre><span></span><code><span class="go">openssl s_client -connect &lt;addr&gt;:&lt;port&gt; -showcerts &lt; /dev/null | openssl x509 &gt; cert.pem</span>
+</code></pre></div>
+<h2 id="_6">ファイル内容確認</h2>
 <h3 id="rsa_1">RSA秘密鍵の確認</h3>
 <div class="highlight"><pre><span></span><code>-----BEGIN RSA PRIVATE KEY-----
 MIIJKAIBAAKCAgEAntBW2JpzhtCgXGjKsR........
@@ -2128,7 +2174,7 @@ MIIEkDCCAngCAQAwHDEaMB........
 <p>「BEGIN CERTIFICATE REQUEST」で始まってENDで終わるファイルであれば以下で確認。</p>
 <div class="highlight"><pre><span></span><code><span class="gp"># </span>openssl<span class="w"> </span>req<span class="w"> </span>-text<span class="w"> </span>-noout<span class="w"> </span>-in<span class="w"> </span>server.csr
 </code></pre></div>
-<h3 id="_5">証明書ファイルの確認</h3>
+<h3 id="_7">証明書ファイルの確認</h3>
 <div class="highlight"><pre><span></span><code>-----BEGIN CERTIFICATE-----
 MIIGKTCCBRGg.......
 :
