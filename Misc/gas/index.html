@@ -1398,6 +1398,26 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    実装
+  </a>
+  
+    <nav class="md-nav" aria-label="実装">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    日付
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#http" class="md-nav__link">
     HTTP通信
   </a>
@@ -1432,14 +1452,14 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     プロパティ
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     トリガー
   </a>
   
@@ -1447,7 +1467,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
     シンプルなトリガー
   </a>
   
@@ -1963,6 +1983,26 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    実装
+  </a>
+  
+    <nav class="md-nav" aria-label="実装">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    日付
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#http" class="md-nav__link">
     HTTP通信
   </a>
@@ -1997,14 +2037,14 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     プロパティ
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     トリガー
   </a>
   
@@ -2012,7 +2052,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
     シンプルなトリガー
   </a>
   
@@ -2052,6 +2092,10 @@
 
 <span class="c1">// 更新</span>
 <span class="nx">sheet</span><span class="p">.</span><span class="nx">getRange</span><span class="p">(</span><span class="s2">"B10"</span><span class="p">).</span><span class="nx">setValue</span><span class="p">(</span><span class="s2">"ここはB10"</span><span class="p">)</span>
+</code></pre></div>
+<h2 id="_3">実装</h2>
+<h3 id="_4">日付</h3>
+<div class="highlight"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">today</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">Utilities</span><span class="p">.</span><span class="nx">formatDate</span><span class="p">(</span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">(),</span><span class="w"> </span><span class="s1">'Asia/Tokyo'</span><span class="p">,</span><span class="w"> </span><span class="s1">'yyyyMMdd'</span><span class="p">);</span>
 </code></pre></div>
 <h2 id="http">HTTP通信</h2>
 <p><code>UrlFetchApp.fetch()</code>を使う。</p>
@@ -2094,7 +2138,7 @@
 <span class="p">}</span>
 </code></pre></div>
 <p><a href="https://developers.google.com/apps-script/guides/dialogs?hl=ja#prompt_dialogs">Google Workspace ドキュメントのダイアログとサイドバー  |  Apps Script  |  Google for Developers</a></p>
-<h2 id="_3">プロパティ</h2>
+<h2 id="_5">プロパティ</h2>
 <p><a href="https://developers.google.com/apps-script/guides/properties?hl=ja">プロパティ サービス  |  Apps Script  |  Google for Developers</a></p>
 <p>ハードコードしたくないパラメタ類はプロパティを使って外部入力可能。いくつか種類がある。</p>
 <ul>
@@ -2102,8 +2146,8 @@
 <li>ユーザープロパティ</li>
 <li>ドキュメントプロパティ</li>
 </ul>
-<h2 id="_4">トリガー</h2>
-<h3 id="_5">シンプルなトリガー</h3>
+<h2 id="_6">トリガー</h2>
+<h3 id="_7">シンプルなトリガー</h3>
 <p><a href="https://developers.google.com/apps-script/guides/triggers?hl=ja">シンプルなトリガー | Apps Script | Google for Developers</a></p>
 <ul>
 <li><code>onEdit(e)</code>: スプレッドシートの値が更新されたら起動</li>
