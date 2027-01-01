@@ -1038,6 +1038,13 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#x509" class="md-nav__link">
+    X.509エラー回避
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2140,6 +2147,13 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#x509" class="md-nav__link">
+    X.509エラー回避
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2273,6 +2287,14 @@ Host github.com
 </code></pre></div>
 <p>pushする場合は以下の通り</p>
 <div class="highlight"><pre><span></span><code><span class="go">git push -u hoge &lt;branch-name&gt;</span>
+</code></pre></div>
+<h3 id="x509">X.509エラー回避</h3>
+<p>自己署名証明書のリモートリポジトリの場合のHTTPS接続でエラーになる場合。</p>
+<div class="highlight"><pre><span></span><code><span class="gp"># </span>1回のみの無効化
+<span class="go">git -c http.sslVerify=false push</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="gp"># </span>対象リポジトリの無効化設定<span class="w"> </span><span class="o">(</span>--localは省略可<span class="o">)</span>
+<span class="go">git config --local http.sslVerify false</span>
 </code></pre></div>
 <h2 id="gitconfig">gitconfig</h2>
 <h3 id="alias">コマンドのalias</h3>
